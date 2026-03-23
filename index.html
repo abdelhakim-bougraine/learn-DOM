@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Panier Shopping</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="shopping-cart">
+        <div class="title">Panier d'achat</div>
+
+        <div class="card" id="item-1">
+            <div class="buttons">
+                <i class="fas fa-trash-alt delete-btn"></i>
+                <i class="fas fa-heart heart-btn"></i>
+            </div>
+
+            <div class="image">
+                <img src="Capture d'écran 2026-01-27 041115.png" alt="Produit 1" />
+            </div>
+
+            <div class="description">
+                <span>T-shirt Design</span>
+                <span Couleur: Noir></span>
+            </div>
+
+            <div class="quantity-controls">
+                <button class="plus-btn"><i class="fas fa-plus-circle"></i></button>
+                <span class="quantity">1</span>
+                <button class="minus-btn"><i class="fas fa-minus-circle"></i></button>
+            </div>
+
+            <div class="total-item-price">
+                Prix Unitaire: <span class="unit-price">250 DH</span>
+            </div>
+        </div>
+
+        <div class="card" id="item-2">
+            <div class="buttons">
+                <i class="fas fa-trash-alt delete-btn"></i>
+                <i class="fas fa-heart heart-btn"></i>
+            </div>
+
+            <div class="image">
+                <img src="Capture d'écran 2026-01-27 041103.png" alt="Produit 2" />
+            </div>
+
+            <div class="description">
+                <span>Baskets Sport</span>
+                <span>Taille: 42</span>
+            </div>
+
+            <div class="quantity-controls">
+                <button class="plus-btn"><i class="fas fa-plus-circle"></i></button>
+                <span class="quantity">1</span>
+                <button class="minus-btn"><i class="fas fa-minus-circle"></i></button>
+            </div>
+
+            <div class="total-item-price">
+                Prix Unitaire: <span class="unit-price">350 DH</span>
+            </div>
+        </div>
+
+        <div class="total-price-container">
+            Total Global: <span class="total">600 DH</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

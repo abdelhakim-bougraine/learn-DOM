@@ -1,0 +1,72 @@
+body {
+    background-color: #f4f7f6;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.shopping-cart {
+    width: 600px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    font-size: 1.2rem;
+}
+
+.delete-btn { cursor: pointer; color: #555; }
+.delete-btn:hover { color: #e74c3c; }
+
+.heart-btn { cursor: pointer; color: #ccc; transition: 0.3s; }
+/* Classe activée par le JS */
+.heart-btn.liked { color: #e74c3c; }
+
+.image img { width: 70px; border-radius: 5px; }
+
+.description { width: 120px; }
+.description span { display: block; font-size: 14px; }
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-controls button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: #3498db;
+}
+
+.total-price-container {
+    margin-top: 20px;
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.total { color: #2ecc71; }
